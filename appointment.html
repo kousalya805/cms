@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <form onsubmit="bookAppointment(event)">
+<input type="text" id="patientName" placeholder="Patient Name">
+<select id="doctor">
+<option>Dr. </option>
+<option>Dr. </option>
+<option>Dr. </option>
+<option>Dr. </option>
+<option>Dr. </option>
+<option>Dr. </option>
+</select>
+<input type="date" id="date"><br>
+<input type="time" id="time"><br>
+<textarea id="reason" placeholder="Reason"></textarea><br>
+<button type="submit">Book</button><br>
+</form>
+<table id="appointmentTable"></table>
+</body>
+</html>
